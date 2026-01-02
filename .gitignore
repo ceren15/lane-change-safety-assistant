@@ -1,0 +1,24 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+yolo_env/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Outputs & logs
+outputs/
+*.log
+
+# ML models (repoya konmaz)
+*.pt
+*.onnx
+*.tflite
+*.h5
+*.keras
